@@ -35,6 +35,7 @@
     },
     "DisableAccounts": true,
     "DisableFirefoxStudies": true,
+    "DisableLaunchOnLogin": true,
     "DisablePocket": true,
     "DisableProfileImport": true,
     "DisableRemoteImprovements": true,
@@ -72,7 +73,10 @@
       "SponsoredStories": false,
       "SponsoredTopSites": false,
       "Stories": false,
-      "TopSites": false
+      "TopSites": false,
+      "Widgets": {
+        "Enabled": false
+      }
     },
     "FirefoxSuggest": {
       "ImproveSuggest": false,
@@ -90,6 +94,7 @@
       "StartPage": "none",
       "URL": "about:blank"
     },
+    "IPProtectionAvailable": false,
     "NewTabPage": false,
     "NoDefaultBookmarks": true,
     "OverrideFirstRunPage": "",
